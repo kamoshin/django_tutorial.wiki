@@ -1,4 +1,4 @@
-Welcome to the django_tutorial wiki!
+「はじめての Django アプリ作成」で詰まったところ、分からなかったところで調べた時に参考になったURLを載せておくところです
 
 ***
 1章
