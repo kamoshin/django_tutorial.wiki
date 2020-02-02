@@ -1,4 +1,8 @@
 Welcome to the django_tutorial wiki!
+
+***
+1章
+
 ***
 2章
 * Djangoの勉強（１）：https://qiita.com/ShimantoAkira/items/ec1130fbd2a65cd5b7f3
@@ -11,5 +15,4 @@ Welcome to the django_tutorial wiki!
 * 
 * 
 ***
-
 3章
