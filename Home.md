@@ -12,7 +12,7 @@ Welcome to the django_tutorial wiki!
 * 「トランザクション」とは何か？を超わかりやすく語ってみた！：https://qiita.com/zd6ir7/items/6568b6c3efc5d6a13865
 * 基本的な特殊メソッドと__str__：https://www.python.ambitious-engineer.com/archives/338
 * querysetについて分かりやすく解説：https://codor.co.jp/django/about-queryset
-* 
-* 
+* イテレーター | Code for Python -パイソンを深く理解するためのサイト-：https://codor.co.jp/python/iterator
+* クエリを生成する：https://djangoproject.jp/doc/ja/1.0/topics/db/queries.html
 ***
 3章
